@@ -10,7 +10,7 @@ import { doc, setDoc } from "firebase/firestore";
 import { db } from "../firebaseConfig";
 
 // Replace with your central EchoPay checkout URL
-const CENTRAL_PAYMENT_URL = "https://echobytepay.vercel.app/flutterwave";
+const CENTRAL_PAYMENT_URL = "https://pay.echobyte.com.ng/flutterwave";
 
 // Replace with the route of your Success Page in this project
 const SUCCESS_REDIRECT_URL = `${window.location.origin}/payment-success`;

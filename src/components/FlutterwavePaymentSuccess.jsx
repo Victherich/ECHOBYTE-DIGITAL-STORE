@@ -277,7 +277,7 @@ import { Context } from "./Context";
 import { doc, getDoc } from "firebase/firestore";
 import { db } from "../firebaseConfig";
 
-const FLUTTERWAVE_VERIFY_ENDPOINT ="https://echobytepay.vercel.app/api/flutterwave_verify";
+const FLUTTERWAVE_VERIFY_ENDPOINT ="https://pay.echobyte.com.ng/api/flutterwave_verify";
 
 const POLL_INTERVAL_MS = 3000; // Check every 3 seconds
 const MAX_ATTEMPTS = 20; // Up to 60 seconds total
